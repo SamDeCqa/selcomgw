@@ -10,7 +10,7 @@ use Optinet\SelcomPgw\Data\OrderStatusResult;
 use Optinet\SelcomPgw\Enums\PaymentStatus;
 use Optinet\SelcomPgw\Support\AmountHelper;
 use Optinet\SelcomPgw\Support\PhoneNormalizer;
-use PHPUnit\Framework\TestCase;
+use Optinet\SelcomPgw\Tests\TestCase;
 
 class SupportHelpersTest extends TestCase
 {

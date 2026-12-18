@@ -82,7 +82,7 @@ class Payment extends Model
         return $this->status->isTerminal();
     }
 
-    public function needsReview(): bool
+    public function isNeedsReview(): bool
     {
         return $this->status === PaymentStatus::NeedsReview;
     }

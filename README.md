@@ -44,17 +44,10 @@ Then install it:
 composer require optinet/selcom-pgw:@dev
 ```
 
-### Publish Config (Optional)
+### Run the Artisan Installer & Migrations
 
 ```bash
-php artisan vendor:publish --tag=selcom-config
-```
-
-### Run Migrations
-
-The package automatically registers the `payments` table migration, so you just run:
-
-```bash
+php artisan selcom:install
 php artisan migrate
 ```
 
@@ -190,10 +183,30 @@ return response()->json([
 Selcom::cancel($payment);
 ```
 
-### Manually Checking Payment Status
+### Manually Checking Payment Status (Code or Artisan)
 
 ```php
 $payment = Selcom::reconcile($payment->uuid);
+```
+
+Or from the terminal (and schedulable in `routes/console.php`):
+
+```bash
+# Reconcile all pending/processing payments
+php artisan selcom:reconcile
+
+# Reconcile a single payment UUID
+php artisan selcom:reconcile 11111111-1111-4111-8111-111111111111
+```
+
+### Querying Payments with Eloquent Scopes
+
+```php
+use Optinet\SelcomPgw\Models\Payment;
+
+$pending = Payment::unfinished()->get();
+$paid = Payment::completed()->latest('paid_at')->get();
+$flagged = Payment::needsReview()->get();
 ```
 
 ---
