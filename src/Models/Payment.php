@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Optinet\SelcomPgw\Models;
 
 use Carbon\CarbonImmutable;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphTo;
 use Optinet\SelcomPgw\Enums\PaymentStatus;
@@ -84,5 +85,41 @@ class Payment extends Model
     public function needsReview(): bool
     {
         return $this->status === PaymentStatus::NeedsReview;
+    }
+
+    /**
+     * Scope: payments that are still waiting for completion (Pending or Processing).
+     *
+     * @param  Builder<self>  $query
+     * @return Builder<self>
+     */
+    public function scopeUnfinished(Builder $query): Builder
+    {
+        return $query->whereIn('status', [
+            PaymentStatus::Pending->value,
+            PaymentStatus::Processing->value,
+        ]);
+    }
+
+    /**
+     * Scope: successfully completed payments.
+     *
+     * @param  Builder<self>  $query
+     * @return Builder<self>
+     */
+    public function scopeCompleted(Builder $query): Builder
+    {
+        return $query->where('status', PaymentStatus::Completed->value);
+    }
+
+    /**
+     * Scope: payments flagged for manual finance review due to amount/currency mismatch.
+     *
+     * @param  Builder<self>  $query
+     * @return Builder<self>
+     */
+    public function scopeNeedsReview(Builder $query): Builder
+    {
+        return $query->where('status', PaymentStatus::NeedsReview->value);
     }
 }

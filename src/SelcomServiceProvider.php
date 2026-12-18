@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Optinet\SelcomPgw;
 
 use Illuminate\Support\ServiceProvider;
+use Optinet\SelcomPgw\Console\InstallSelcomCommand;
+use Optinet\SelcomPgw\Console\ReconcileSelcomPaymentsCommand;
 use Optinet\SelcomPgw\Selcom\SelcomTransport;
 use Optinet\SelcomPgw\Services\PaymentProcessor;
 
@@ -40,6 +42,11 @@ class SelcomServiceProvider extends ServiceProvider
     public function boot(): void
     {
         if ($this->app->runningInConsole()) {
+            $this->commands([
+                InstallSelcomCommand::class,
+                ReconcileSelcomPaymentsCommand::class,
+            ]);
+
             $this->publishes([
                 __DIR__ . '/../config/selcom.php' => config_path('selcom.php'),
             ], 'selcom-config');
