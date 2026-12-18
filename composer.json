@@ -1,0 +1,58 @@
+{
+    "name": "optinet/selcom-pgw",
+    "description": "A beginner-friendly, maintainable, and scalable Laravel package for the Selcom Payment Gateway.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "selcom",
+        "payment-gateway",
+        "payments",
+        "tanzania",
+        "mobile-money",
+        "ussd",
+        "checkout"
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/cache": "^11.0|^12.0|^13.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/queue": "^11.0|^12.0|^13.0",
+        "illuminate/routing": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Optinet\\SelcomPgw\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Optinet\\SelcomPgw\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Optinet\\SelcomPgw\\SelcomServiceProvider"
+            ],
+            "aliases": {
+                "Selcom": "Optinet\\SelcomPgw\\Facades\\Selcom"
+            }
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
