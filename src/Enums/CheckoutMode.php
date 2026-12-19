@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Enums;
+namespace Cqa\SelcomPgw\Enums;
 
 /**
  * Determines how the customer will complete the Selcom checkout.

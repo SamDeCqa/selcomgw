@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw;
+namespace Cqa\SelcomPgw;
 
 use Illuminate\Support\ServiceProvider;
-use Optinet\SelcomPgw\Console\InstallSelcomCommand;
-use Optinet\SelcomPgw\Console\ReconcileSelcomPaymentsCommand;
-use Optinet\SelcomPgw\Selcom\SelcomTransport;
-use Optinet\SelcomPgw\Services\PaymentProcessor;
+use Cqa\SelcomPgw\Console\InstallSelcomCommand;
+use Cqa\SelcomPgw\Console\ReconcileSelcomPaymentsCommand;
+use Cqa\SelcomPgw\Selcom\SelcomTransport;
+use Cqa\SelcomPgw\Services\PaymentProcessor;
 
 /**
  * Registers Selcom PGW configuration, singletons, migrations, and webhook routes.

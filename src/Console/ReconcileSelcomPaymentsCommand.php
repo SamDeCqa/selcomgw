@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Console;
+namespace Cqa\SelcomPgw\Console;
 
 use Illuminate\Console\Command;
-use Optinet\SelcomPgw\Exceptions\SelcomException;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Services\PaymentProcessor;
+use Cqa\SelcomPgw\Exceptions\SelcomException;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Services\PaymentProcessor;
 
 /**
  * Manually reconciles a single Selcom order or all unfinished payments in the database.

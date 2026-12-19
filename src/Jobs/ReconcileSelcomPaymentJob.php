@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Jobs;
+namespace Cqa\SelcomPgw\Jobs;
 
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Bus\Dispatchable;
 use Illuminate\Queue\InteractsWithQueue;
 use Illuminate\Queue\SerializesModels;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Services\PaymentProcessor;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Services\PaymentProcessor;
 
 /**
  * Background reconciliation job that polls Selcom's `order-status` endpoint.

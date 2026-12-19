@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests\Feature;
+namespace Cqa\SelcomPgw\Tests\Feature;
 
 use Illuminate\Http\Client\Request;
 use Illuminate\Support\Facades\Http;
-use Optinet\SelcomPgw\Exceptions\SelcomException;
-use Optinet\SelcomPgw\Selcom\Requests\CancelOrderRequest;
-use Optinet\SelcomPgw\Selcom\Requests\OrderStatusRequest;
-use Optinet\SelcomPgw\Selcom\SelcomTransport;
-use Optinet\SelcomPgw\Tests\TestCase;
+use Cqa\SelcomPgw\Exceptions\SelcomException;
+use Cqa\SelcomPgw\Selcom\Requests\CancelOrderRequest;
+use Cqa\SelcomPgw\Selcom\Requests\OrderStatusRequest;
+use Cqa\SelcomPgw\Selcom\SelcomTransport;
+use Cqa\SelcomPgw\Tests\TestCase;
 
 class SelcomTransportTest extends TestCase
 {

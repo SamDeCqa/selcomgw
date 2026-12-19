@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Selcom\Requests;
+namespace Cqa\SelcomPgw\Selcom\Requests;
 
-use Optinet\SelcomPgw\Contracts\Payable;
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Data\BuyerData;
-use Optinet\SelcomPgw\Data\CheckoutInitResult;
-use Optinet\SelcomPgw\Enums\HttpMethod;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Support\AmountHelper;
+use Cqa\SelcomPgw\Contracts\Payable;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Data\BuyerData;
+use Cqa\SelcomPgw\Data\CheckoutInitResult;
+use Cqa\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Support\AmountHelper;
 
 /**
  * Creates a full Selcom hosted checkout order (supports cards + mobile money with billing details).

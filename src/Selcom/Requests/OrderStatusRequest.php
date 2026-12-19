@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Selcom\Requests;
+namespace Cqa\SelcomPgw\Selcom\Requests;
 
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Data\OrderStatusResult;
-use Optinet\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Data\OrderStatusResult;
+use Cqa\SelcomPgw\Enums\HttpMethod;
 
 /**
  * Queries Selcom's authoritative status endpoint for a given order ID.

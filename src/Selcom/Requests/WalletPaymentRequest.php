@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Selcom\Requests;
+namespace Cqa\SelcomPgw\Selcom\Requests;
 
 use Illuminate\Support\Str;
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\HttpMethod;
-use Optinet\SelcomPgw\Support\PhoneNormalizer;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Support\PhoneNormalizer;
 
 /**
  * Triggers a USSD mobile money push prompt directly on the customer's phone

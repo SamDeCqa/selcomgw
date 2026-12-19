@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Enums;
+namespace Cqa\SelcomPgw\Enums;
 
 /**
  * HTTP methods supported by the Selcom Payment Gateway API.

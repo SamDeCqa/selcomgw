@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Exceptions;
+namespace Cqa\SelcomPgw\Exceptions;
 
 use RuntimeException;
 use Throwable;

@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests;
+namespace Cqa\SelcomPgw\Tests;
 
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
-use Optinet\SelcomPgw\Facades\Selcom;
-use Optinet\SelcomPgw\SelcomServiceProvider;
+use Cqa\SelcomPgw\Facades\Selcom;
+use Cqa\SelcomPgw\SelcomServiceProvider;
 use Orchestra\Testbench\TestCase as Orchestra;
 
 abstract class TestCase extends Orchestra

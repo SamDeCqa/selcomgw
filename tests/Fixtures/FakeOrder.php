@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests\Fixtures;
+namespace Cqa\SelcomPgw\Tests\Fixtures;
 
 use Illuminate\Database\Eloquent\Model;
-use Optinet\SelcomPgw\Concerns\HasSelcomPayments;
-use Optinet\SelcomPgw\Contracts\Payable;
-use Optinet\SelcomPgw\Data\BuyerData;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Concerns\HasSelcomPayments;
+use Cqa\SelcomPgw\Contracts\Payable;
+use Cqa\SelcomPgw\Data\BuyerData;
+use Cqa\SelcomPgw\Models\Payment;
 
 /**
  * Minimal example model showing how any Eloquent model plugs into Selcom PGW.

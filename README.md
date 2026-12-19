@@ -1,4 +1,4 @@
-# Selcom PGW for Laravel (`optinet/selcom-pgw`)
+# Selcom PGW for Laravel (`cqa/selcom-pgw`)
 
 A beginner-friendly, maintainable, and scalable Laravel package for integrating the **Selcom Payment Gateway** (Tanzania).
 
@@ -41,7 +41,7 @@ In your Laravel app's `composer.json`, add a local repository pointing to this p
 Then install it:
 
 ```bash
-composer require optinet/selcom-pgw:@dev
+composer require cqa/selcom-pgw:@dev
 ```
 
 ### Run the Artisan Installer & Migrations
@@ -92,10 +92,10 @@ Implement `Payable` and use the `HasSelcomPayments` trait on any Eloquent model:
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Optinet\SelcomPgw\Concerns\HasSelcomPayments;
-use Optinet\SelcomPgw\Contracts\Payable;
-use Optinet\SelcomPgw\Data\BuyerData;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Concerns\HasSelcomPayments;
+use Cqa\SelcomPgw\Contracts\Payable;
+use Cqa\SelcomPgw\Data\BuyerData;
+use Cqa\SelcomPgw\Models\Payment;
 
 class Order extends Model implements Payable
 {
@@ -149,8 +149,8 @@ Use the `Selcom` facade (or inject `PaymentProcessor` in your controller/service
 ### Option A: Hosted Checkout Page (Cards + Mobile Money)
 
 ```php
-use Optinet\SelcomPgw\Enums\CheckoutMode;
-use Optinet\SelcomPgw\Facades\Selcom;
+use Cqa\SelcomPgw\Enums\CheckoutMode;
+use Cqa\SelcomPgw\Facades\Selcom;
 
 $payment = Selcom::initiate($order, CheckoutMode::FullHosted);
 
@@ -202,7 +202,7 @@ php artisan selcom:reconcile 11111111-1111-4111-8111-111111111111
 ### Querying Payments with Eloquent Scopes
 
 ```php
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Models\Payment;
 
 $pending = Payment::unfinished()->get();
 $paid = Payment::completed()->latest('paid_at')->get();
@@ -216,8 +216,8 @@ $flagged = Payment::needsReview()->get();
 - **Webhook Route:** Automatically registered at `POST /webhooks/selcom` (route name: `selcom.webhook`, using the `api` middleware so no CSRF token is needed).
 - **Queue Worker:** Make sure your Laravel queue worker is running (`php artisan queue:work`) so incoming webhooks and 3-minute safety-net reconciliation jobs (`ReconcileSelcomPaymentJob`) are processed automatically.
 - **Events:**
-  - `Optinet\SelcomPgw\Events\PaymentCompleted` — Dispatched after `onPaymentCompleted()` commits. Great for sending receipts or emails.
-  - `Optinet\SelcomPgw\Events\PaymentFlaggedForReview` — Dispatched if Selcom reports `COMPLETED` with a mismatched amount or currency. Great for alerting your finance team.
+  - `Cqa\SelcomPgw\Events\PaymentCompleted` — Dispatched after `onPaymentCompleted()` commits. Great for sending receipts or emails.
+  - `Cqa\SelcomPgw\Events\PaymentFlaggedForReview` — Dispatched if Selcom reports `COMPLETED` with a mismatched amount or currency. Great for alerting your finance team.
 
 ---
 
@@ -230,8 +230,8 @@ Need to add Selcom Disbursements, Utility Payments, or Stored Cards? Create a si
 
 namespace App\Payments\Requests;
 
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\HttpMethod;
 
 /** @implements SelcomRequest<array<string, mixed>> */
 readonly class UtilityLookupRequest implements SelcomRequest

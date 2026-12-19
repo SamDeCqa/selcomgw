@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Data;
+namespace Cqa\SelcomPgw\Data;
 
 /**
  * Typed result returned by Selcom when creating a checkout order.

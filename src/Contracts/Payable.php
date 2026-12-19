@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Contracts;
+namespace Cqa\SelcomPgw\Contracts;
 
 use Illuminate\Database\Eloquent\Relations\MorphMany;
-use Optinet\SelcomPgw\Data\BuyerData;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Data\BuyerData;
+use Cqa\SelcomPgw\Models\Payment;
 
 /**
  * Implement this interface on any Eloquent model that can be paid for

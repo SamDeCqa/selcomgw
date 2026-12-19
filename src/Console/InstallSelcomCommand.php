@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Console;
+namespace Cqa\SelcomPgw\Console;
 
 use Illuminate\Console\Command;
 

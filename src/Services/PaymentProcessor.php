@@ -2,27 +2,27 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Services;
+namespace Cqa\SelcomPgw\Services;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Str;
-use Optinet\SelcomPgw\Contracts\Payable;
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\CheckoutMode;
-use Optinet\SelcomPgw\Enums\PaymentStatus;
-use Optinet\SelcomPgw\Events\PaymentCompleted;
-use Optinet\SelcomPgw\Events\PaymentFlaggedForReview;
-use Optinet\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Selcom\Requests\CancelOrderRequest;
-use Optinet\SelcomPgw\Selcom\Requests\CreateMinimalOrderRequest;
-use Optinet\SelcomPgw\Selcom\Requests\CreateOrderRequest;
-use Optinet\SelcomPgw\Selcom\Requests\OrderStatusRequest;
-use Optinet\SelcomPgw\Selcom\Requests\WalletPaymentRequest;
-use Optinet\SelcomPgw\Selcom\SelcomTransport;
-use Optinet\SelcomPgw\Support\AmountHelper;
+use Cqa\SelcomPgw\Contracts\Payable;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\CheckoutMode;
+use Cqa\SelcomPgw\Enums\PaymentStatus;
+use Cqa\SelcomPgw\Events\PaymentCompleted;
+use Cqa\SelcomPgw\Events\PaymentFlaggedForReview;
+use Cqa\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Selcom\Requests\CancelOrderRequest;
+use Cqa\SelcomPgw\Selcom\Requests\CreateMinimalOrderRequest;
+use Cqa\SelcomPgw\Selcom\Requests\CreateOrderRequest;
+use Cqa\SelcomPgw\Selcom\Requests\OrderStatusRequest;
+use Cqa\SelcomPgw\Selcom\Requests\WalletPaymentRequest;
+use Cqa\SelcomPgw\Selcom\SelcomTransport;
+use Cqa\SelcomPgw\Support\AmountHelper;
 
 /**
  * Feature-agnostic payment lifecycle orchestrator.

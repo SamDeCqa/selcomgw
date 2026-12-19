@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Concerns;
+namespace Cqa\SelcomPgw\Concerns;
 
 use Illuminate\Database\Eloquent\Relations\MorphMany;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Models\Payment;
 
 /**
  * Drop-in trait for Eloquent models implementing the `Payable` contract.

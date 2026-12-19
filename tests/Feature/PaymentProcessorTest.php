@@ -2,20 +2,20 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests\Feature;
+namespace Cqa\SelcomPgw\Tests\Feature;
 
 use Illuminate\Http\Client\Request;
 use Illuminate\Support\Facades\Event;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Queue;
-use Optinet\SelcomPgw\Enums\CheckoutMode;
-use Optinet\SelcomPgw\Enums\PaymentStatus;
-use Optinet\SelcomPgw\Events\PaymentCompleted;
-use Optinet\SelcomPgw\Events\PaymentFlaggedForReview;
-use Optinet\SelcomPgw\Facades\Selcom;
-use Optinet\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
-use Optinet\SelcomPgw\Tests\Fixtures\FakeOrder;
-use Optinet\SelcomPgw\Tests\TestCase;
+use Cqa\SelcomPgw\Enums\CheckoutMode;
+use Cqa\SelcomPgw\Enums\PaymentStatus;
+use Cqa\SelcomPgw\Events\PaymentCompleted;
+use Cqa\SelcomPgw\Events\PaymentFlaggedForReview;
+use Cqa\SelcomPgw\Facades\Selcom;
+use Cqa\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
+use Cqa\SelcomPgw\Tests\Fixtures\FakeOrder;
+use Cqa\SelcomPgw\Tests\TestCase;
 
 class PaymentProcessorTest extends TestCase
 {

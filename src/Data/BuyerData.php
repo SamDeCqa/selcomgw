@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Data;
+namespace Cqa\SelcomPgw\Data;
 
-use Optinet\SelcomPgw\Support\PhoneNormalizer;
+use Cqa\SelcomPgw\Support\PhoneNormalizer;
 
 /**
  * Immutable buyer and billing details required by Selcom checkout endpoints.

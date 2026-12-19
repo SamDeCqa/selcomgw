@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests\Unit;
+namespace Cqa\SelcomPgw\Tests\Unit;
 
-use Optinet\SelcomPgw\Data\BuyerData;
-use Optinet\SelcomPgw\Data\CheckoutInitResult;
-use Optinet\SelcomPgw\Data\OrderStatusResult;
-use Optinet\SelcomPgw\Enums\PaymentStatus;
-use Optinet\SelcomPgw\Support\AmountHelper;
-use Optinet\SelcomPgw\Support\PhoneNormalizer;
-use Optinet\SelcomPgw\Tests\TestCase;
+use Cqa\SelcomPgw\Data\BuyerData;
+use Cqa\SelcomPgw\Data\CheckoutInitResult;
+use Cqa\SelcomPgw\Data\OrderStatusResult;
+use Cqa\SelcomPgw\Enums\PaymentStatus;
+use Cqa\SelcomPgw\Support\AmountHelper;
+use Cqa\SelcomPgw\Support\PhoneNormalizer;
+use Cqa\SelcomPgw\Tests\TestCase;
 
 class SupportHelpersTest extends TestCase
 {

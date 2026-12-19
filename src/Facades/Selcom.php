@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Facades;
+namespace Cqa\SelcomPgw\Facades;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Facade;
-use Optinet\SelcomPgw\Contracts\Payable;
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\CheckoutMode;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Services\PaymentProcessor;
+use Cqa\SelcomPgw\Contracts\Payable;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\CheckoutMode;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Services\PaymentProcessor;
 
 /**
  * Convenience facade for starting, reconciling, and cancelling Selcom payments.

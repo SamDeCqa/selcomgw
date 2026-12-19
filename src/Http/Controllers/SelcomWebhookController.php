@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Http\Controllers;
+namespace Cqa\SelcomPgw\Http\Controllers;
 
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Cache;
-use Optinet\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Jobs\ReconcileSelcomPaymentJob;
+use Cqa\SelcomPgw\Models\Payment;
 
 /**
  * Single webhook endpoint for every Payable model in your application.

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Models;
+namespace Cqa\SelcomPgw\Models;
 
 use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphTo;
-use Optinet\SelcomPgw\Enums\PaymentStatus;
+use Cqa\SelcomPgw\Enums\PaymentStatus;
 
 /**
  * Central polymorphic payment ledger.

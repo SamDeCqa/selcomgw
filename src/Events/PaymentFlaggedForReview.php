@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Events;
+namespace Cqa\SelcomPgw\Events;
 
 use Illuminate\Foundation\Events\Dispatchable;
 use Illuminate\Queue\SerializesModels;
-use Optinet\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Models\Payment;
 
 /**
  * Dispatched when Selcom reports COMPLETED, but the settled amount or currency

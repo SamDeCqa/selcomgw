@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Contracts;
+namespace Cqa\SelcomPgw\Contracts;
 
-use Optinet\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Enums\HttpMethod;
 
 /**
  * Contract implemented by every Selcom API endpoint class.

@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 use Illuminate\Support\Facades\Route;
-use Optinet\SelcomPgw\Http\Controllers\SelcomWebhookController;
+use Cqa\SelcomPgw\Http\Controllers\SelcomWebhookController;
 
 Route::post(
     (string) config('selcom.webhook.path', 'webhooks/selcom'),

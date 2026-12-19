@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Selcom;
+namespace Cqa\SelcomPgw\Selcom;
 
 use Carbon\CarbonImmutable;
 use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Support\Facades\Http;
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\HttpMethod;
-use Optinet\SelcomPgw\Exceptions\SelcomException;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Exceptions\SelcomException;
 use SensitiveParameter;
 
 /**

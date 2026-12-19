@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Selcom\Requests;
+namespace Cqa\SelcomPgw\Selcom\Requests;
 
-use Optinet\SelcomPgw\Contracts\SelcomRequest;
-use Optinet\SelcomPgw\Enums\HttpMethod;
+use Cqa\SelcomPgw\Contracts\SelcomRequest;
+use Cqa\SelcomPgw\Enums\HttpMethod;
 
 /**
  * Cancels an unpaid Selcom checkout order.

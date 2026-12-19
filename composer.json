@@ -1,5 +1,5 @@
 {
-    "name": "optinet/selcom-pgw",
+    "name": "cqa/selcom-pgw",
     "description": "A beginner-friendly, maintainable, and scalable Laravel package for the Selcom Payment Gateway.",
     "type": "library",
     "license": "MIT",
@@ -23,21 +23,21 @@
     },
     "autoload": {
         "psr-4": {
-            "Optinet\\SelcomPgw\\": "src/"
+            "Cqa\\SelcomPgw\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Optinet\\SelcomPgw\\Tests\\": "tests/"
+            "Cqa\\SelcomPgw\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Optinet\\SelcomPgw\\SelcomServiceProvider"
+                "Cqa\\SelcomPgw\\SelcomServiceProvider"
             ],
             "aliases": {
-                "Selcom": "Optinet\\SelcomPgw\\Facades\\Selcom"
+                "Selcom": "Cqa\\SelcomPgw\\Facades\\Selcom"
             }
         }
     },

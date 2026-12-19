@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Enums;
+namespace Cqa\SelcomPgw\Enums;
 
 /**
  * Lifecycle states for a payment record in the local database.

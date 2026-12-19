@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Tests\Feature;
+namespace Cqa\SelcomPgw\Tests\Feature;
 
 use Illuminate\Support\Facades\Http;
-use Optinet\SelcomPgw\Enums\PaymentStatus;
-use Optinet\SelcomPgw\Models\Payment;
-use Optinet\SelcomPgw\Tests\Fixtures\FakeOrder;
-use Optinet\SelcomPgw\Tests\TestCase;
+use Cqa\SelcomPgw\Enums\PaymentStatus;
+use Cqa\SelcomPgw\Models\Payment;
+use Cqa\SelcomPgw\Tests\Fixtures\FakeOrder;
+use Cqa\SelcomPgw\Tests\TestCase;
 
 class ArtisanCommandsTest extends TestCase
 {

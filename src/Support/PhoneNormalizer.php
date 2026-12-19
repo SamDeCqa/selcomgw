@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Support;
+namespace Cqa\SelcomPgw\Support;
 
 /**
  * Normalizes phone numbers into Selcom's expected MSISDN format (digits only, e.g. "255712345678").

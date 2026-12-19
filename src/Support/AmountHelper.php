@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Optinet\SelcomPgw\Support;
+namespace Cqa\SelcomPgw\Support;
 
 /**
  * Helpers for formatting and comparing monetary amounts safely without float rounding bugs.
